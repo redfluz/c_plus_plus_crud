@@ -1,0 +1,34 @@
+# IDE
+.idea/
+*.iml
+
+# Local configuration with credentials
+.env
+
+# Build directories
+cmake-build-*/
+build/
+out/
+
+# In-source CMake artifacts (if someone runs `cmake .` in the root)
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+compile_commands.json
+build.ninja
+Makefile
+
+# Compiled artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.dylib
+*.so
+*.dll
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
